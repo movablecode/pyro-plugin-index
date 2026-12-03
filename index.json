@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T18:57:53Z",
+  "updated_at": "2026-12-03T21:47:01Z",
   "packages": [
     {
       "name": "tetris",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "description": "TUI Tetris with idle gravity via main-VM TUI timers",
       "author": "Pyro TUI Tetris contributors",
       "repo": "movablecode/pyro-tetris",
-      "tag": "v0.1.1",
-      "tarball_url": "https://raw.githubusercontent.com/movablecode/pyro-tetris/a78c844d2c6c762d89e766dbe43a537b777934ab/dist/tetris-0.1.1.tar.gz",
-      "sha256": "eb901e86bf7ac57a37cc7e14b263a97e2cfd6dcc1ddc44c75e6b97d74b2b91a4",
+      "tag": "v0.1.2",
+      "tarball_url": "https://raw.githubusercontent.com/movablecode/pyro-tetris/ec209db7a34350f55db5859b7d99cda03d948932/dist/tetris-0.1.2.tar.gz",
+      "sha256": "f18b74edea028585a5f12e0d74b02c4f4a1fd505ffdd5220c1a8695666551be4",
       "min_pyro": "0.5.106",
       "vm": "main",
       "permissions": [],
