@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T21:47:01Z",
+  "updated_at": "2026-12-19T11:24:06Z",
   "packages": [
     {
       "name": "tetris",
@@ -16,6 +16,26 @@
       "permissions": [],
       "tags": [
         "game",
+        "tui"
+      ]
+    },
+    {
+      "name": "ascii-drawer",
+      "version": "0.1.0",
+      "description": "ASCII diagram drawer (asciiflow-style): draw boxes/arrows with mouse or keys, insert into the editor, .dio save/load",
+      "author": "Pyro ASCII Drawer contributors",
+      "repo": "movablecode/pyro-ascii-drawer",
+      "tag": "v0.1.0",
+      "tarball_url": "https://raw.githubusercontent.com/movablecode/pyro-ascii-drawer/a40bbd1e0747c9331ab229f09322e1f7524bd1be/dist/ascii-drawer-0.1.0.tar.gz",
+      "sha256": "ccf7fb10aff17a78c66b628ed3d9505f97276f38903662ac4c6996b3c651a410",
+      "min_pyro": "0.7.0",
+      "vm": "main",
+      "permissions": [
+        "fs"
+      ],
+      "tags": [
+        "ascii",
+        "diagram",
         "tui"
       ]
     }
