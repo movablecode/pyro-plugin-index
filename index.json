@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T11:24:06Z",
+  "updated_at": "2026-12-19T13:35:00Z",
   "packages": [
     {
       "name": "tetris",
@@ -21,13 +21,13 @@
     },
     {
       "name": "ascii-drawer",
-      "version": "0.1.0",
-      "description": "ASCII diagram drawer (asciiflow-style): draw boxes/arrows with mouse or keys, insert into the editor, .dio save/load",
+      "version": "0.2.0",
+      "description": "ASCII diagram drawer (asciiflow-style): draw boxes/arrows with mouse or keys, copy selections to clipboard, insert into the editor, .dio save/load",
       "author": "Pyro ASCII Drawer contributors",
       "repo": "movablecode/pyro-ascii-drawer",
-      "tag": "v0.1.0",
-      "tarball_url": "https://raw.githubusercontent.com/movablecode/pyro-ascii-drawer/a40bbd1e0747c9331ab229f09322e1f7524bd1be/dist/ascii-drawer-0.1.0.tar.gz",
-      "sha256": "ccf7fb10aff17a78c66b628ed3d9505f97276f38903662ac4c6996b3c651a410",
+      "tag": "v0.2.0",
+      "tarball_url": "https://raw.githubusercontent.com/movablecode/pyro-ascii-drawer/19ec560c644eb214aa0237123232b879c934b42e/dist/ascii-drawer-0.2.0.tar.gz",
+      "sha256": "4fd765d99ce743f529534cf69dad14ac67b2519aa8dd408ad71b088eeef418c3",
       "min_pyro": "0.7.0",
       "vm": "main",
       "permissions": [
@@ -36,6 +36,24 @@
       "tags": [
         "ascii",
         "diagram",
+        "tui"
+      ]
+    },
+    {
+      "name": "solitaire",
+      "version": "0.1.0",
+      "description": "Klondike solitaire in a Workarea TUI tab (mouse drag & drop + keyboard)",
+      "author": "Pyro Solitaire contributors",
+      "repo": "movablecode/pyro-solitaire",
+      "tag": "v0.1.0",
+      "tarball_url": "https://raw.githubusercontent.com/movablecode/pyro-solitaire/09d4ec0274e65c177ee8cb742d155b768adba769/dist/solitaire-0.1.0.tar.gz",
+      "sha256": "554753ac1259f9ecd1c154d2bb8244d6e66e295f36c3a192e9a3caecd10c53d3",
+      "min_pyro": "0.8.0",
+      "vm": "main",
+      "permissions": [],
+      "tags": [
+        "game",
+        "solitaire",
         "tui"
       ]
     }
