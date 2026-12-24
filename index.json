@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T21:36:54Z",
+  "updated_at": "2026-12-24T21:42:44Z",
   "packages": [
     {
       "name": "tetris",
@@ -59,13 +59,13 @@
     },
     {
       "name": "rottk2",
-      "version": "0.6.0",
-      "description": "ROTTK-2 三國志風 lazy grand strategy in a Workarea TUI tab: 28 cities, 222 officers, 24 historic events, semi-auto SG2 battles, duels, fates, XP growth",
+      "version": "0.7.0",
+      "description": "ROTTK-2 삼국지풍 그랜드 전략 (전면 한국어 UI·픽셀 전략 지도): 28개 도시, 222명 장수, 24개 역사 이벤트, 반자동 전투, 일기토, 천하 통일",
       "author": "billycrew",
       "repo": "movablecode/rottk2",
-      "tag": "v0.6.0",
-      "tarball_url": "https://raw.githubusercontent.com/movablecode/rottk2/d2cccea9644faef8082e54a0cd4914823cd0c45f/dist/rottk2-0.6.0.tar.gz",
-      "sha256": "f4102a05bfdd1187c6e56e499b15fe865f0d3034b9de2cdbdc846e44863e428f",
+      "tag": "v0.7.0",
+      "tarball_url": "https://raw.githubusercontent.com/movablecode/rottk2/295b306da78bc7787e12217d0dff877d9e31492c/dist/rottk2-0.7.0.tar.gz",
+      "sha256": "504b9da12faf6c4c0cb8b3a0b05cc0837159413d9c68510266acd018dc97ed84",
       "min_pyro": "0.7.2",
       "vm": "main",
       "permissions": [
