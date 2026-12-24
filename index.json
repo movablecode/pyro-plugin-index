@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T22:36:57Z",
+  "updated_at": "2026-12-24T23:07:19Z",
   "packages": [
     {
       "name": "tetris",
@@ -59,13 +59,13 @@
     },
     {
       "name": "rottk2",
-      "version": "0.7.2",
-      "description": "ROTTK-2 삼국지풍 그랜드 전략 (전면 한국어 UI·픽셀 전략 지도): 28개 도시, 222명 장수, 24개 역사 이벤트, 반자동 전투, 일기토, 천하 통일·풀픽셀 전략지도·초상화 카드",
+      "version": "0.7.3",
+      "description": "V ROTTK — vector-graphics Three Kingdoms grand strategy for pyro: 28 cities, 222 officers, 60 portrait cards, officer inspect, colored pixel map, quit confirm",
       "author": "billycrew",
       "repo": "movablecode/rottk2",
-      "tag": "v0.7.2",
-      "tarball_url": "https://raw.githubusercontent.com/movablecode/rottk2/773cf28a7ad4c9d76b5e385f56d822827ba9264e/dist/rottk2-0.7.2.tar.gz",
-      "sha256": "dda423e96f2f014efb25e5c28483e3f52e433b32860a22e7ceb502cfb626f8cf",
+      "tag": "v0.7.3",
+      "tarball_url": "https://raw.githubusercontent.com/movablecode/rottk2/e36c727d4d9cd7119632a994b976dfda0dde35b6/dist/rottk2-0.7.3.tar.gz",
+      "sha256": "179ec096253bdf51913d27c8e28cc60fd24af1133ce3c7ca8ffe40ea58720e73",
       "min_pyro": "0.7.2",
       "vm": "main",
       "permissions": [
