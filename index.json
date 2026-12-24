@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T13:35:00Z",
+  "updated_at": "2026-12-24T20:49:11Z",
   "packages": [
     {
       "name": "tetris",
@@ -54,6 +54,26 @@
       "tags": [
         "game",
         "solitaire",
+        "tui"
+      ]
+    },
+    {
+      "name": "rottk2",
+      "version": "0.6.0",
+      "description": "ROTTK-2 三國志風 lazy grand strategy in a Workarea TUI tab: 28 cities, 222 officers, 24 historic events, semi-auto SG2 battles, duels, fates, XP growth",
+      "author": "billycrew",
+      "repo": "movablecode/rottk2",
+      "tag": "v0.6.0",
+      "tarball_url": "https://raw.githubusercontent.com/movablecode/rottk2/d2cccea9644faef8082e54a0cd4914823cd0c45f/dist/rottk2-0.6.0.tar.gz",
+      "sha256": "f4102a05bfdd1187c6e56e499b15fe865f0d3034b9de2cdbdc846e44863e428f",
+      "min_pyro": "0.7.2",
+      "vm": "main",
+      "permissions": [
+        "fs"
+      ],
+      "tags": [
+        "game",
+        "strategy",
         "tui"
       ]
     }
