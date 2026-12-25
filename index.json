@@ -59,13 +59,13 @@
     },
     {
       "name": "rottk2",
-      "version": "0.10.0",
+      "version": "0.10.1",
       "description": "V ROTTK (Vsamgokji) vector-graphic Three Kingdoms grand strategy - portrait batch-1: 30 cel-style 16-color heroes",
       "author": "billycrew",
       "repo": "movablecode/rottk2",
-      "tag": "v0.9.5",
-      "tarball_url": "https://raw.githubusercontent.com/movablecode/rottk2/fcdf794103f73be4ca9d581d2e044e921b76f3a4/dist/rottk2-0.10.0.tar.gz",
-      "sha256": "919eccd17918e070df18657eed5a122988d860da513bcf96339222c2d89b3c02",
+      "tag": "v0.10.1",
+      "tarball_url": "https://raw.githubusercontent.com/movablecode/rottk2/97caff311590837b6a5cc921600b6178a871b32b/dist/rottk2-0.10.1.tar.gz",
+      "sha256": "f532beea304d8bf9dcfc818d184fbde6b613e0dccbf668cbd94f912650fe9bda",
       "min_pyro": "0.7.2",
       "vm": "main",
       "permissions": [
