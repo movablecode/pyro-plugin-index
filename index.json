@@ -59,13 +59,13 @@
     },
     {
       "name": "rottk2",
-      "version": "0.9.5",
-      "description": "V ROTTK (삼국지) — 541명 무장 · 체인 대화 이벤트 · 인기/파벌 반발 시스템 · 전황/계절 앰비언트 대사 · 포로 설득/탈주",
+      "version": "0.10.0",
+      "description": "V ROTTK (Vsamgokji) vector-graphic Three Kingdoms grand strategy - portrait batch-1: 30 cel-style 16-color heroes",
       "author": "billycrew",
       "repo": "movablecode/rottk2",
       "tag": "v0.9.5",
-      "tarball_url": "https://raw.githubusercontent.com/movablecode/rottk2/46333ccbadd8fbaf2afc7bbf41c9bb26b75cb6fa/dist/rottk2-0.9.5.tar.gz",
-      "sha256": "d67fffd53d8f10fd62c9a39047c377d292bb8537861c8f3bf0ecba80ada25a58",
+      "tarball_url": "https://raw.githubusercontent.com/movablecode/rottk2/fcdf794103f73be4ca9d581d2e044e921b76f3a4/dist/rottk2-0.10.0.tar.gz",
+      "sha256": "919eccd17918e070df18657eed5a122988d860da513bcf96339222c2d89b3c02",
       "min_pyro": "0.7.2",
       "vm": "main",
       "permissions": [
