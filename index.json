@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T09:10:00Z",
+  "updated_at": "2026-12-25T00:10:35Z",
   "packages": [
     {
       "name": "tetris",
@@ -59,13 +59,13 @@
     },
     {
       "name": "rottk2",
-      "version": "0.8.0",
-      "description": "V ROTTK — vector-graphics Three Kingdoms grand strategy for pyro: 28 cities, 541 officers, 150 portrait cards, officer inspect, colored pixel map, quit confirm",
+      "version": "0.8.1",
+      "description": "V ROTTK — vector-graphics Three Kingdoms grand strategy for pyro: 28 cities, 541 officers, 541 KOEI-style 16-color pixel faces, officer inspect, colored pixel map, quit confirm",
       "author": "billycrew",
       "repo": "movablecode/rottk2",
-      "tag": "v0.8.0",
-      "tarball_url": "https://raw.githubusercontent.com/movablecode/rottk2/b65db56916d5198403df0b666bdead58da27f038/dist/rottk2-0.8.0.tar.gz",
-      "sha256": "fb6aff188230f671eb1d94bfec8cf3ec0342c204276ddebc680022617566382c",
+      "tag": "v0.8.1",
+      "tarball_url": "https://raw.githubusercontent.com/movablecode/rottk2/060c1a2b3e4d382723052ef99c4cdd5e8cc1ad36/dist/rottk2-0.8.1.tar.gz",
+      "sha256": "07a9ee1a8534a79e8e7c013000b3e2a78ca3e80c1d6ffefec1628ed1d807525f",
       "min_pyro": "0.7.2",
       "vm": "main",
       "permissions": [
