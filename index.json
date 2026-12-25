@@ -59,13 +59,13 @@
     },
     {
       "name": "rottk2",
-      "version": "0.8.1",
-      "description": "V ROTTK — vector-graphics Three Kingdoms grand strategy for pyro: 28 cities, 541 officers, 541 KOEI-style 16-color pixel faces, officer inspect, colored pixel map, quit confirm",
+      "version": "0.8.2",
+      "description": "V ROTTK (삼국지) — 541명 무장 · 1:1 nearest 픽셀 초상화(144×216 / 288×432 lg) · 한글 전략 시뮬레이션",
       "author": "billycrew",
       "repo": "movablecode/rottk2",
-      "tag": "v0.8.1",
-      "tarball_url": "https://raw.githubusercontent.com/movablecode/rottk2/060c1a2b3e4d382723052ef99c4cdd5e8cc1ad36/dist/rottk2-0.8.1.tar.gz",
-      "sha256": "07a9ee1a8534a79e8e7c013000b3e2a78ca3e80c1d6ffefec1628ed1d807525f",
+      "tag": "v0.8.2",
+      "tarball_url": "https://raw.githubusercontent.com/movablecode/rottk2/f59c6156afcabfd397ed6a5a537594583bc1a9a8/dist/rottk2-0.8.2.tar.gz",
+      "sha256": "8dff5c9d3be01d17c0cc9ce889f0607ff3eebe5ad1f061fc32743a8df5609fce",
       "min_pyro": "0.7.2",
       "vm": "main",
       "permissions": [
@@ -75,7 +75,8 @@
         "game",
         "strategy",
         "tui"
-      ]
+      ],
+      "updated_at": "2026-12-25T00:31:14Z"
     },
     {
       "name": "rottk-1",
