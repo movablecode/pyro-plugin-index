@@ -59,13 +59,13 @@
     },
     {
       "name": "rottk2",
-      "version": "0.9.0",
-      "description": "V ROTTK (삼국지) — 541명 무장 · 기질 6축 · 명장면 32종 대형 대화 연출 · 내정 위임 · 건물/정통성/관계망",
+      "version": "0.9.1",
+      "description": "V ROTTK (삼국지) — 541명 무장 · 기질 6축 · 명장면 32종 · 20명 고유 대사/기질 독백 · 내정 위임 · 매뉴얼 v2",
       "author": "billycrew",
       "repo": "movablecode/rottk2",
-      "tag": "v0.9.0",
-      "tarball_url": "https://raw.githubusercontent.com/movablecode/rottk2/7776ec7819bd4ec2c6f34c9e1ee1513159f5a123/dist/rottk2-0.9.0.tar.gz",
-      "sha256": "a67e9884cbe3b91fb5f03c8cf13a4bb29187b183bcedec15f76f2b06b37431f9",
+      "tag": "v0.9.1",
+      "tarball_url": "https://raw.githubusercontent.com/movablecode/rottk2/8f0cd47ea136fe473ae4bb1291a34a9c0aa42977/dist/rottk2-0.9.1.tar.gz",
+      "sha256": "2d43843a8658488edf4ae77adb3563b7a0210864b92bb1d1eae77e9baffbac1c",
       "min_pyro": "0.7.2",
       "vm": "main",
       "permissions": [
@@ -76,7 +76,7 @@
         "strategy",
         "tui"
       ],
-      "updated_at": "2026-12-25T01:11:12Z"
+      "updated_at": "2026-12-25T01:20:06Z"
     },
     {
       "name": "rottk-1",
