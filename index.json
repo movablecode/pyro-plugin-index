@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T02:22:11Z",
+  "updated_at": "2026-12-25T02:23:32Z",
   "packages": [
     {
       "name": "tetris",
@@ -59,13 +59,13 @@
     },
     {
       "name": "rottk2",
-      "version": "0.9.4",
-      "description": "V ROTTK (삼국지) — 541명 무장 · 명장면 92종 · 42명 고유 대사 · 도시 Lv/건물 배지 · 창발 관계망 · 포로 설득/탈주",
+      "version": "0.9.5",
+      "description": "V ROTTK (삼국지) — 541명 무장 · 체인 대화 이벤트 · 인기/파벌 반발 시스템 · 전황/계절 앰비언트 대사 · 포로 설득/탈주",
       "author": "billycrew",
       "repo": "movablecode/rottk2",
-      "tag": "v0.9.4",
-      "tarball_url": "https://raw.githubusercontent.com/movablecode/rottk2/1bdfd95ee5a39024654b4ee557a62d1e3f7bf3f8/dist/rottk2-0.9.4.tar.gz",
-      "sha256": "493a6dd667457d41311abf28fa5d84d81f9c5bb423361eb32d2f7da5e102853e",
+      "tag": "v0.9.5",
+      "tarball_url": "https://raw.githubusercontent.com/movablecode/rottk2/46333ccbadd8fbaf2afc7bbf41c9bb26b75cb6fa/dist/rottk2-0.9.5.tar.gz",
+      "sha256": "d67fffd53d8f10fd62c9a39047c377d292bb8537861c8f3bf0ecba80ada25a58",
       "min_pyro": "0.7.2",
       "vm": "main",
       "permissions": [
@@ -76,7 +76,7 @@
         "strategy",
         "tui"
       ],
-      "updated_at": "2026-12-25T01:38:55Z"
+      "updated_at": "2026-12-25T02:23:32Z"
     },
     {
       "name": "rottk-1",
