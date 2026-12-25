@@ -59,13 +59,13 @@
     },
     {
       "name": "rottk2",
-      "version": "0.8.3",
-      "description": "V ROTTK (삼국지) — 541명 무장 · 1:1 nearest 픽셀 초상화(144×216 / 288×432 lg) · 셀 텍스트 한글 UI(px.text tofu 제거)",
+      "version": "0.9.0",
+      "description": "V ROTTK (삼국지) — 541명 무장 · 기질 6축 · 명장면 32종 대형 대화 연출 · 내정 위임 · 건물/정통성/관계망",
       "author": "billycrew",
       "repo": "movablecode/rottk2",
-      "tag": "v0.8.3",
-      "tarball_url": "https://raw.githubusercontent.com/movablecode/rottk2/7ad9542362b2a45777af28165d0e20e27d0e2955/dist/rottk2-0.8.3.tar.gz",
-      "sha256": "7dc677b262adc8d30c292730f4cbd58298516605272ad533be7dc26bf1bc76dc",
+      "tag": "v0.9.0",
+      "tarball_url": "https://raw.githubusercontent.com/movablecode/rottk2/7776ec7819bd4ec2c6f34c9e1ee1513159f5a123/dist/rottk2-0.9.0.tar.gz",
+      "sha256": "a67e9884cbe3b91fb5f03c8cf13a4bb29187b183bcedec15f76f2b06b37431f9",
       "min_pyro": "0.7.2",
       "vm": "main",
       "permissions": [
@@ -76,7 +76,7 @@
         "strategy",
         "tui"
       ],
-      "updated_at": "2026-12-25T00:51:14Z"
+      "updated_at": "2026-12-25T01:11:12Z"
     },
     {
       "name": "rottk-1",
