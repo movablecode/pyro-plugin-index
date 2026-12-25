@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T05:06:44Z",
+  "updated_at": "2026-12-25T05:10:49Z",
   "packages": [
     {
       "name": "tetris",
@@ -80,13 +80,13 @@
     },
     {
       "name": "rottk-1",
-      "version": "0.122.67",
+      "version": "0.122.68",
       "description": "ROTTK-1: Three Kingdoms grand strategy game on the pyro.game 2D renderer (640x480 pixel window, tilemap, 64x64 portraits, bitmap Korean/ASCII font): 36 cities, 528 officers, domestic/tax/unrest, tactical battles, diplomacy, historical events, save slots",
       "author": "movablecode",
       "repo": "movablecode/pyro-rottk1",
-      "tag": "v0.122.67",
-      "tarball_url": "https://raw.githubusercontent.com/movablecode/pyro-rottk1/0695dcdd59f69f537771a2af610c303233bae801/dist/rottk-1-0.122.67.tar.gz",
-      "sha256": "28eeb7e8915d850c944994ec70ad99f76de5acf36afa9ccb4d9801cf48c9cd78",
+      "tag": "v0.122.68",
+      "tarball_url": "https://raw.githubusercontent.com/movablecode/pyro-rottk1/ff076cb3895837a4f3bdf9ed43dafda4c1061d9e/dist/rottk-1-0.122.68.tar.gz",
+      "sha256": "e8673aae4f726ca0318830491cf821a523375d5d35c9879243bdf7bec00e7c10",
       "min_pyro": "0.8.4",
       "vm": "main",
       "permissions": [],
