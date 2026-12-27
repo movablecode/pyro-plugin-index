@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T22:09:07Z",
+  "updated_at": "2026-12-27T22:42:00Z",
   "packages": [
     {
       "name": "tetris",
@@ -120,13 +120,13 @@
     },
     {
       "name": "adventure",
-      "version": "0.1.0",
-      "description": "Adventure game middleware: data-pack runtime covering Sierra (4-verb), LucasArts (sentence/dialogue-tree), Revolution (2-button smart cursor) and Wizardry-style first-person dungeon RPG; fullscreen scene/narration model, validator, pack loader. Includes smoke, rpg_smoke and KQ4 proof packs",
+      "version": "0.2.0",
+      "description": "Adventure game middleware: data-pack runtime covering Sierra (4-verb), LucasArts (sentence/dialogue-tree), Revolution (2-button smart cursor) and Wizardry-style first-person dungeon RPG; fullscreen scene/narration model, validator, pack loader. Game packs install as separate plugins (e.g. adventure-pack-kq4)",
       "author": "movablecode",
       "repo": "movablecode/pyro-adventure",
-      "tag": "v0.1.0",
-      "tarball_url": "https://raw.githubusercontent.com/movablecode/pyro-adventure/f77e8ec0ad9d00f01ae5752d59069db1b873baba/dist/adventure-v0.1.0.tar.gz",
-      "sha256": "0a70bc6eb254c4fd8557f3a13b2194a58f009de35248eb0267e108985cf4cc7b",
+      "tag": "v0.2.0",
+      "tarball_url": "https://raw.githubusercontent.com/movablecode/pyro-adventure/506ae41c78483f4bc79ba8430610f55e4508d60f/dist/adventure-v0.2.0.tar.gz",
+      "sha256": "e3bec83e8e021a2cc9c7c105205f13fb98a760595cc0b1d20587ede2ff12ddcc",
       "min_pyro": "0.8.9",
       "vm": "main",
       "permissions": [
@@ -138,6 +138,29 @@
         "game",
         "middleware"
       ]
+    },
+    {
+      "name": "adventure-pack-kq4",
+      "version": "0.1.0",
+      "description": "King's Quest IV proof pack for pyro-adventure (SCI0 Korean extract, Sierra 4-verb profile): 4 rooms, dialogue trees, opening narration scene",
+      "author": "movablecode",
+      "repo": "movablecode/pyro-adventure-pack-kq4",
+      "tag": "v0.1.0",
+      "tarball_url": "https://raw.githubusercontent.com/movablecode/pyro-adventure-pack-kq4/08ba8812710486c1e23c17598b5e03064bf4a31b/dist/adventure-pack-kq4-0.1.0.tar.gz",
+      "sha256": "6e604241f2af09047663f1ca966d7f4e56e09c8bb0a6fffa974c6182415288de",
+      "min_pyro": "0.8.11",
+      "vm": "main",
+      "permissions": [
+        "fs"
+      ],
+      "tags": [
+        "adventure",
+        "pack",
+        "kq4"
+      ],
+      "dependencies": {
+        "adventure": ">=0.2.0"
+      }
     }
   ]
 }
