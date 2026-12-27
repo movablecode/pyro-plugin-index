@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T19:55:51Z",
+  "updated_at": "2026-12-27T22:09:07Z",
   "packages": [
     {
       "name": "tetris",
@@ -116,6 +116,27 @@
         "adventure",
         "mystery",
         "2d"
+      ]
+    },
+    {
+      "name": "adventure",
+      "version": "0.1.0",
+      "description": "Adventure game middleware: data-pack runtime covering Sierra (4-verb), LucasArts (sentence/dialogue-tree), Revolution (2-button smart cursor) and Wizardry-style first-person dungeon RPG; fullscreen scene/narration model, validator, pack loader. Includes smoke, rpg_smoke and KQ4 proof packs",
+      "author": "movablecode",
+      "repo": "movablecode/pyro-adventure",
+      "tag": "v0.1.0",
+      "tarball_url": "https://raw.githubusercontent.com/movablecode/pyro-adventure/f77e8ec0ad9d00f01ae5752d59069db1b873baba/dist/adventure-v0.1.0.tar.gz",
+      "sha256": "0a70bc6eb254c4fd8557f3a13b2194a58f009de35248eb0267e108985cf4cc7b",
+      "min_pyro": "0.8.9",
+      "vm": "main",
+      "permissions": [
+        "fs"
+      ],
+      "tags": [
+        "framework",
+        "adventure",
+        "game",
+        "middleware"
       ]
     }
   ]
