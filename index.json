@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T20:13:04Z",
+  "updated_at": "2026-12-28T20:53:18Z",
   "packages": [
     {
       "name": "tetris",
@@ -116,7 +116,9 @@
         "adventure",
         "mystery",
         "2d"
-      ]
+      ],
+      "pak_url": "https://raw.githubusercontent.com/movablecode/pyro-bequest/70bf5bbf0ba19ad9d996c48d632ae62f6467cf4c/dist/bequest-v1.0.19.pak",
+      "pak_sha256": "904233055245de0355cc8aff90b2f19f5e6cee4699b68b23c3bb9334caaf7911"
     },
     {
       "name": "adventure",
