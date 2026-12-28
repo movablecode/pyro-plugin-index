@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T21:04:12Z",
+  "updated_at": "2026-12-28T21:23:56Z",
   "packages": [
     {
       "name": "tetris",
@@ -99,13 +99,13 @@
     },
     {
       "name": "bequest",
-      "version": "1.0.20",
-      "description": "Bequest (\ub300\ub839\uc758 \uc720\uc0b0): Misty Acres mansion point-and-click mystery adventure \u2014 ADM core structure (element objects, action queue, room model), 40 rooms, Korean dialogue, NPC schedules, 8 timed murders, deduction exam, 3 endings",
+      "version": "1.0.21",
+      "description": "Bequest (대령의 유산): Misty Acres mansion point-and-click mystery adventure — ADM core structure (element objects, action queue, room model), 40 rooms, Korean dialogue, NPC schedules, 8 timed murders, deduction exam, 3 endings",
       "author": "movablecode",
       "repo": "movablecode/bequest",
-      "tag": "v1.0.20",
-      "tarball_url": "https://raw.githubusercontent.com/movablecode/pyro-bequest/7b17323a6074c01f1474a6d59908c7d591c0a727/dist/bequest-v1.0.20.tar.gz",
-      "sha256": "51eb945277774e7b64d2ec5ffb56af615983b298b5c31c4c80d55a702e49ceb5",
+      "tag": "v1.0.21",
+      "tarball_url": "https://raw.githubusercontent.com/movablecode/pyro-bequest/b86acc42c2cc94e5afa222219ea9f18085dd1122/dist/bequest-v1.0.21.tar.gz",
+      "sha256": "99bb244c5b9e5a09459f4dc9e1fa00cc7382003c6214ba906b6921bbd704cd08",
       "min_pyro": "0.8.9",
       "vm": "main",
       "permissions": [
@@ -117,8 +117,8 @@
         "mystery",
         "2d"
       ],
-      "pak_url": "https://raw.githubusercontent.com/movablecode/pyro-bequest/7b17323a6074c01f1474a6d59908c7d591c0a727/dist/bequest-v1.0.20.pak",
-      "pak_sha256": "c8abc2bc28e1e4c6fed64dc7ba19da0b2eb1130cb0892d7a80fe201015b8528c"
+      "pak_url": "https://raw.githubusercontent.com/movablecode/pyro-bequest/b86acc42c2cc94e5afa222219ea9f18085dd1122/dist/bequest-v1.0.21.pak",
+      "pak_sha256": "431c9be5d1559573d0e58f0ecca261e14c9361ce9834d4b336ffe69e31888357"
     },
     {
       "name": "adventure",
