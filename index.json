@@ -99,13 +99,13 @@
     },
     {
       "name": "bequest",
-      "version": "1.0.11",
+      "version": "1.0.12",
       "description": "Bequest (대령의 유산): Misty Acres mansion point-and-click mystery adventure — title menu & arrival intro, 40 rooms, 877-line Korean dialogue, NPC schedules and 8 timed murders, deduction exam, 3 endings, Sleuth-O-Meter grades",
       "author": "movablecode",
       "repo": "movablecode/bequest",
-      "tag": "v1.0.11",
-      "tarball_url": "https://raw.githubusercontent.com/movablecode/pyro-bequest/4a6032aa1dd99ebdc67bc5c071298a3244eca393/dist/bequest-v1.0.11.tar.gz",
-      "sha256": "65c16a948b215b2ec9bafc24fdd7e38ce53f9f56b2eee501f2932c0600e4f36b",
+      "tag": "v1.0.12",
+      "tarball_url": "https://raw.githubusercontent.com/movablecode/pyro-bequest/a6ac2e97c7b2506a96e18ccdfd1d4740486815c4/dist/bequest-v1.0.12.tar.gz",
+      "sha256": "a80324ea200fdcfc6994de53e447e1477347a0cae6911780166618a29b736836",
       "min_pyro": "0.8.9",
       "vm": "main",
       "permissions": [
