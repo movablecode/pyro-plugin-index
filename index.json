@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T00:12:11Z",
+  "updated_at": "2026-12-29T00:53:54Z",
   "packages": [
     {
       "name": "tetris",
@@ -99,13 +99,13 @@
     },
     {
       "name": "bequest",
-      "version": "1.0.25",
+      "version": "1.0.26",
       "description": "Bequest (대령의 유산): Misty Acres mansion point-and-click mystery adventure — ADM core structure (element objects, action queue, room model), 40 rooms, Korean dialogue, NPC schedules, 8 timed murders, deduction exam, 3 endings",
       "author": "movablecode",
       "repo": "movablecode/bequest",
-      "tag": "v1.0.25",
-      "tarball_url": "https://raw.githubusercontent.com/movablecode/pyro-bequest/0fdf7e10d53e46b7ca07ae26cb3ec2783c0f5835/dist/bequest-v1.0.25.tar.gz",
-      "sha256": "7d8efc3ac7f325166a379b39f99706cb9c449d58dc7bf83d5eb71773585b0bfe",
+      "tag": "v1.0.26",
+      "tarball_url": "https://raw.githubusercontent.com/movablecode/pyro-bequest/f593426a91ed3f60ee925adb5e31ea76c285cac7/dist/bequest-v1.0.26.tar.gz",
+      "sha256": "61fee678002d739b0b120a401bbe1dcc7c2de1d75aaf2f2d6915ad0694d7bc15",
       "min_pyro": "0.8.9",
       "vm": "main",
       "permissions": [
@@ -117,8 +117,8 @@
         "mystery",
         "2d"
       ],
-      "pak_url": "https://raw.githubusercontent.com/movablecode/pyro-bequest/0fdf7e10d53e46b7ca07ae26cb3ec2783c0f5835/dist/bequest-v1.0.25.pak",
-      "pak_sha256": "22255b4b9127be0498b18133d660bd51fe244161054afdad5c8b323779fd81b5"
+      "pak_url": "https://raw.githubusercontent.com/movablecode/pyro-bequest/f593426a91ed3f60ee925adb5e31ea76c285cac7/dist/bequest-v1.0.26.pak",
+      "pak_sha256": "0a5d0b9af99dcd17131bdd30f82524e0bed51561be3a589564c68278674230b2"
     },
     {
       "name": "adventure",
