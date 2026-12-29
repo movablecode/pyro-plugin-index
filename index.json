@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T15:42:23Z",
+  "updated_at": "2026-12-29T15:56:00Z",
   "packages": [
     {
       "name": "tetris",
@@ -189,13 +189,13 @@
     },
     {
       "name": "danmaku",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "description": "pyro-danmaku — ACM-powered vertical danmaku shoot-'em-up game plugin for Pyro (Opus BGM/SFX, pixel-art sprites, boss waves, focus/bomb)",
       "author": "movablecode",
       "repo": "movablecode/pyro-danmaku",
-      "tag": "v0.1.4",
-      "tarball_url": "https://raw.githubusercontent.com/movablecode/pyro-danmaku/7f3bb5af0da07cfeea0f910c64761b2159977976/dist/danmaku-0.1.4.tar.gz",
-      "sha256": "866b818d2e67f3677ddcad4fd5ed6ed0f1b28c7594f15f75008bd3892d4a4060",
+      "tag": "v0.1.5",
+      "tarball_url": "https://raw.githubusercontent.com/movablecode/pyro-danmaku/fe29bacda0467694be745d0a2fbf8cd019660597/dist/danmaku-0.1.5.tar.gz",
+      "sha256": "79feb91f158b58064d470364d678cf81f7419479f20f99da34cdfcd99d50000a",
       "min_pyro": "0.9.8",
       "vm": "main",
       "permissions": [
@@ -210,7 +210,7 @@
       "dependencies": {
         "acm": ">=0.1.0"
       },
-      "updated_at": "2026-12-29T15:42:23Z"
+      "updated_at": "2026-12-29T15:56:00Z"
     }
   ]
 }
