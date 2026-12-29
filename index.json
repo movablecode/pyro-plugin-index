@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T05:59:50Z",
+  "updated_at": "2026-12-29T14:27:35Z",
   "packages": [
     {
       "name": "tetris",
@@ -100,7 +100,7 @@
     {
       "name": "bequest",
       "version": "1.0.34",
-      "description": "Bequest (\ub300\ub839\uc758 \uc720\uc0b0): Misty Acres mansion point-and-click mystery adventure \u2014 ADM core structure (element objects, action queue, room model), 40 rooms, Korean dialogue, NPC schedules, 8 timed murders, deduction exam, 3 endings",
+      "description": "Bequest (대령의 유산): Misty Acres mansion point-and-click mystery adventure — ADM core structure (element objects, action queue, room model), 40 rooms, Korean dialogue, NPC schedules, 8 timed murders, deduction exam, 3 endings",
       "author": "movablecode",
       "repo": "movablecode/bequest",
       "tag": "v1.0.34",
@@ -163,6 +163,54 @@
       "dependencies": {
         "adventure": ">=0.2.0"
       }
+    },
+    {
+      "name": "acm",
+      "version": "0.1.1",
+      "description": "ACM — Pure-Lua arcade sprite middleware for pyro.game (entities, pools, anim FSM, collision, bullets, particles, tilemap/camera, scenes, save)",
+      "author": "movablecode",
+      "repo": "movablecode/pyro-acm",
+      "tag": "v0.1.1",
+      "tarball_url": "https://raw.githubusercontent.com/movablecode/pyro-acm/1c4d9904ca49719487fb2a9024db7f41b20f4d03/dist/acm-0.1.1.tar.gz",
+      "sha256": "b10737eb9a0758eef133866223281876fa47e96a89c60406a65f6e7d7d4b4d82",
+      "min_pyro": "0.9.7",
+      "vm": "main",
+      "permissions": [
+        "fs"
+      ],
+      "tags": [
+        "framework",
+        "game",
+        "arcade",
+        "2d",
+        "middleware"
+      ],
+      "updated_at": "2026-12-29T14:27:35Z"
+    },
+    {
+      "name": "danmaku",
+      "version": "0.1.2",
+      "description": "pyro-danmaku — ACM-powered vertical danmaku shoot-'em-up game plugin for Pyro (Opus BGM/SFX, pixel-art sprites, boss waves, focus/bomb)",
+      "author": "movablecode",
+      "repo": "movablecode/pyro-danmaku",
+      "tag": "v0.1.2",
+      "tarball_url": "https://raw.githubusercontent.com/movablecode/pyro-danmaku/81d0c621f563b3a0cb934cbec9bea8942f6d0d8c/dist/danmaku-0.1.2.tar.gz",
+      "sha256": "cb53b41532eb1c9ed02ad6d2390a035b498606f18631639d71eaf989d7aa0546",
+      "min_pyro": "0.9.8",
+      "vm": "main",
+      "permissions": [
+        "fs"
+      ],
+      "tags": [
+        "game",
+        "danmaku",
+        "shooter",
+        "2d"
+      ],
+      "dependencies": {
+        "acm": ">=0.1.0"
+      },
+      "updated_at": "2026-12-29T14:27:35Z"
     }
   ]
 }
