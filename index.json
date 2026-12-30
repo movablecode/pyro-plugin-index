@@ -100,7 +100,7 @@
     {
       "name": "bequest",
       "version": "1.0.34",
-      "description": "Bequest (\ub300\ub839\uc758 \uc720\uc0b0): Misty Acres mansion point-and-click mystery adventure \u2014 ADM core structure (element objects, action queue, room model), 40 rooms, Korean dialogue, NPC schedules, 8 timed murders, deduction exam, 3 endings",
+      "description": "Bequest (대령의 유산): Misty Acres mansion point-and-click mystery adventure — ADM core structure (element objects, action queue, room model), 40 rooms, Korean dialogue, NPC schedules, 8 timed murders, deduction exam, 3 endings",
       "author": "movablecode",
       "repo": "movablecode/bequest",
       "tag": "v1.0.34",
@@ -167,7 +167,7 @@
     {
       "name": "acm",
       "version": "0.1.5",
-      "description": "ACM \u2014 Pure-Lua arcade sprite middleware for pyro.game (entities, pools, anim FSM, collision, bullets, particles, tilemap/camera, scenes, save, core Debug Output tab)",
+      "description": "ACM — Pure-Lua arcade sprite middleware for pyro.game (entities, pools, anim FSM, collision, bullets, particles, tilemap/camera, scenes, save, core Debug Output tab)",
       "author": "movablecode",
       "repo": "movablecode/pyro-acm",
       "tag": "v0.1.5",
@@ -190,7 +190,7 @@
     {
       "name": "danmaku",
       "version": "0.1.5",
-      "description": "pyro-danmaku \u2014 ACM-powered vertical danmaku shoot-'em-up game plugin for Pyro (Opus BGM/SFX, pixel-art sprites, boss waves, focus/bomb)",
+      "description": "pyro-danmaku — ACM-powered vertical danmaku shoot-'em-up game plugin for Pyro (Opus BGM/SFX, pixel-art sprites, boss waves, focus/bomb)",
       "author": "movablecode",
       "repo": "movablecode/pyro-danmaku",
       "tag": "v0.1.5",
@@ -215,7 +215,7 @@
     {
       "name": "adm",
       "version": "0.2.0",
-      "description": "ADM \u2014 Standalone pure-Lua adventure middleware for pyro.game (9-slot loop, ActionQueue, A*, walk_area, 8-dir actor FSM, hotspots, dialog, save)",
+      "description": "ADM — Standalone pure-Lua adventure middleware for pyro.game (9-slot loop, ActionQueue, A*, walk_area, 8-dir actor FSM, hotspots, dialog, save)",
       "author": "movablecode",
       "repo": "movablecode/pyro-adm",
       "tag": "adm-v0.2.0",
@@ -237,7 +237,7 @@
     {
       "name": "adm-dummy-quest",
       "version": "0.3.0",
-      "description": "ADQ \u2014 minimal dummy quest game powered by pyro-adm (1 room, 2 actors, 8-dir sprites, A* pathfinding, hotspots, talk/look/use)",
+      "description": "ADQ — minimal dummy quest game powered by pyro-adm (1 room, 2 actors, 8-dir sprites, A* pathfinding, hotspots, talk/look/use)",
       "author": "movablecode",
       "repo": "movablecode/adm-dummy-quest",
       "tag": "v0.3.0",
@@ -260,13 +260,13 @@
     },
     {
       "name": "imageviewer",
-      "version": "0.1.1",
-      "description": "Lightweight PNG/WebP image viewer in a Workarea TUI tab (px.image bilinear zoom/pan)",
+      "version": "0.1.2",
+      "description": "Lightweight PNG/WebP image viewer in a Workarea TUI tab (px.image bilinear zoom/pan, palette path prompt)",
       "author": "movablecode",
       "repo": "movablecode/pyro-imageviewer",
-      "tag": "v0.1.1",
-      "tarball_url": "https://raw.githubusercontent.com/movablecode/pyro-imageviewer/510f134920f61b3a05624caa5d3befbc535e5534/dist/imageviewer-0.1.1.tar.gz",
-      "sha256": "f3c0dbba7291dcb887720b66288dd090edff680e61ba0d11aefd694ef77059d9",
+      "tag": "v0.1.2",
+      "tarball_url": "https://raw.githubusercontent.com/movablecode/pyro-imageviewer/ed7179df3ceadb1910ec67af73334e83c4cefc96/dist/imageviewer-0.1.2.tar.gz",
+      "sha256": "f752ee3844627813decb4fbbd6f3ff61f5015d771f135571fd42c17a7ca0ad1e",
       "min_pyro": "0.9.22",
       "vm": "main",
       "permissions": [
@@ -277,8 +277,8 @@
         "image",
         "tui"
       ],
-      "updated_at": "2026-12-30T13:47:17Z"
+      "updated_at": "2026-12-30T23:01:26Z"
     }
   ],
-  "generated_at": "2026-12-30T14:05:41Z"
+  "generated_at": "2026-12-30T23:01:26Z"
 }
