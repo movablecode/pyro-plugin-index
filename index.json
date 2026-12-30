@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T00:47:00Z",
+  "updated_at": "2026-12-30T01:58:00Z",
   "packages": [
     {
       "name": "tetris",
@@ -166,14 +166,14 @@
     },
     {
       "name": "acm",
-      "version": "0.1.2",
-      "description": "ACM — Pure-Lua arcade sprite middleware for pyro.game (entities, pools, anim FSM, collision, bullets, particles, tilemap/camera, scenes, save, Debug Output tab)",
+      "version": "0.1.4",
+      "description": "ACM — Pure-Lua arcade sprite middleware for pyro.game (entities, pools, anim FSM, collision, bullets, particles, tilemap/camera, scenes, save, core Debug Output tab)",
       "author": "movablecode",
       "repo": "movablecode/pyro-acm",
-      "tag": "v0.1.2",
-      "tarball_url": "https://raw.githubusercontent.com/movablecode/pyro-acm/ae4d7f6e6f68d674187fe522a9f4f3a05c291c3c/dist/acm-0.1.2.tar.gz",
-      "sha256": "2a2bf7434eb5c828ac619df1181a7ecf1365f534569407d2aa5891d5561679d8",
-      "min_pyro": "0.9.7",
+      "tag": "v0.1.4",
+      "tarball_url": "https://raw.githubusercontent.com/movablecode/pyro-acm/2f39a0c06b117d13deb8af766e8a7f077b430267/dist/acm-0.1.4.tar.gz",
+      "sha256": "6369f927f8ea3751c7549c1aee5a660541470a2cac76ed6019414b19edb1b4f1",
+      "min_pyro": "0.9.13",
       "vm": "main",
       "permissions": [
         "fs"
@@ -185,7 +185,7 @@
         "2d",
         "middleware"
       ],
-      "updated_at": "2026-12-30T00:47:00Z"
+      "updated_at": "2026-12-30T01:58:00Z"
     },
     {
       "name": "danmaku",
