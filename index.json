@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T03:41:00Z",
+  "updated_at": "2026-12-30T14:06:14Z",
   "packages": [
     {
       "name": "tetris",
@@ -100,7 +100,7 @@
     {
       "name": "bequest",
       "version": "1.0.34",
-      "description": "Bequest (대령의 유산): Misty Acres mansion point-and-click mystery adventure — ADM core structure (element objects, action queue, room model), 40 rooms, Korean dialogue, NPC schedules, 8 timed murders, deduction exam, 3 endings",
+      "description": "Bequest (\ub300\ub839\uc758 \uc720\uc0b0): Misty Acres mansion point-and-click mystery adventure \u2014 ADM core structure (element objects, action queue, room model), 40 rooms, Korean dialogue, NPC schedules, 8 timed murders, deduction exam, 3 endings",
       "author": "movablecode",
       "repo": "movablecode/bequest",
       "tag": "v1.0.34",
@@ -167,7 +167,7 @@
     {
       "name": "acm",
       "version": "0.1.5",
-      "description": "ACM — Pure-Lua arcade sprite middleware for pyro.game (entities, pools, anim FSM, collision, bullets, particles, tilemap/camera, scenes, save, core Debug Output tab)",
+      "description": "ACM \u2014 Pure-Lua arcade sprite middleware for pyro.game (entities, pools, anim FSM, collision, bullets, particles, tilemap/camera, scenes, save, core Debug Output tab)",
       "author": "movablecode",
       "repo": "movablecode/pyro-acm",
       "tag": "v0.1.5",
@@ -190,7 +190,7 @@
     {
       "name": "danmaku",
       "version": "0.1.5",
-      "description": "pyro-danmaku — ACM-powered vertical danmaku shoot-'em-up game plugin for Pyro (Opus BGM/SFX, pixel-art sprites, boss waves, focus/bomb)",
+      "description": "pyro-danmaku \u2014 ACM-powered vertical danmaku shoot-'em-up game plugin for Pyro (Opus BGM/SFX, pixel-art sprites, boss waves, focus/bomb)",
       "author": "movablecode",
       "repo": "movablecode/pyro-danmaku",
       "tag": "v0.1.5",
@@ -214,13 +214,13 @@
     },
     {
       "name": "adm",
-      "version": "0.1.0",
-      "description": "ADM — Standalone pure-Lua adventure middleware for pyro.game (9-slot loop, ActionQueue, A*, walk_area, actor FSM, hotspots, dialog, save)",
+      "version": "0.2.0",
+      "description": "ADM \u2014 Standalone pure-Lua adventure middleware for pyro.game (9-slot loop, ActionQueue, A*, walk_area, 8-dir actor FSM, hotspots, dialog, save)",
       "author": "movablecode",
       "repo": "movablecode/pyro-adm",
-      "tag": "adm-v0.1.0",
-      "tarball_url": "https://raw.githubusercontent.com/movablecode/pyro-adm/b5871cfc5df1711c776538084f44acaab3250265/dist/adm-0.1.0.tar.gz",
-      "sha256": "2c5f78ebf93fdf7a2a213d8c8b199b3f3904fd5eeb9e7a09f127f2e6dd1d75d6",
+      "tag": "adm-v0.2.0",
+      "tarball_url": "https://raw.githubusercontent.com/movablecode/pyro-adm/e88aee6f4de3479de7b6888d4d07bf94828d28e2/dist/adm-0.2.0.tar.gz",
+      "sha256": "ae15dad58b9edd7ca24851b24c45056c958c305e09caddd402134231f6e00bcf",
       "min_pyro": "0.9.16",
       "vm": "main",
       "permissions": [
@@ -232,17 +232,17 @@
         "game",
         "middleware"
       ],
-      "updated_at": "2026-12-30T09:48:00Z"
+      "updated_at": "2026-12-30T14:06:14Z"
     },
     {
       "name": "adm-dummy-quest",
-      "version": "0.2.1",
-      "description": "ADQ — minimal dummy quest game powered by pyro-adm (1 room, 2 actors, 4-dir sprites, A* pathfinding, hotspots, talk/look/use)",
+      "version": "0.3.0",
+      "description": "ADQ \u2014 minimal dummy quest game powered by pyro-adm (1 room, 2 actors, 8-dir sprites, A* pathfinding, hotspots, talk/look/use)",
       "author": "movablecode",
       "repo": "movablecode/adm-dummy-quest",
-      "tag": "v0.2.1",
-      "tarball_url": "https://raw.githubusercontent.com/movablecode/adm-dummy-quest/44c1cdcf9a31c247666aef66c87b5790c1450b0d/dist/adm-dummy-quest-0.2.1.tar.gz",
-      "sha256": "ede109d1adf3a0dc1e4fb909eb76af3d07f8019654bfaab7a50461c816e630c4",
+      "tag": "v0.3.0",
+      "tarball_url": "https://raw.githubusercontent.com/movablecode/adm-dummy-quest/63c7656b5896973aa9f06907ab7b5918ca5c88c3/dist/adm-dummy-quest-0.3.0.tar.gz",
+      "sha256": "1d0777042ba3cbbd2fd2626750fcbf0eb41d39392ef5580eb5ac64570e7ebe72",
       "min_pyro": "0.9.16",
       "vm": "main",
       "permissions": [
@@ -254,9 +254,9 @@
         "sample"
       ],
       "dependencies": {
-        "adm": ">=0.1.0"
+        "adm": ">=0.2.0"
       },
-      "updated_at": "2026-12-30T10:43:24Z"
+      "updated_at": "2026-12-30T14:06:14Z"
     },
     {
       "name": "imageviewer",
@@ -280,5 +280,5 @@
       "updated_at": "2026-12-30T13:47:17Z"
     }
   ],
-  "generated_at": "2026-12-30T13:47:17Z"
+  "generated_at": "2026-12-30T14:05:41Z"
 }
