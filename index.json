@@ -257,7 +257,28 @@
         "adm": ">=0.1.0"
       },
       "updated_at": "2026-12-30T10:43:24Z"
+    },
+    {
+      "name": "imageviewer",
+      "version": "0.1.1",
+      "description": "Lightweight PNG/WebP image viewer in a Workarea TUI tab (px.image bilinear zoom/pan)",
+      "author": "movablecode",
+      "repo": "movablecode/pyro-imageviewer",
+      "tag": "v0.1.1",
+      "tarball_url": "https://raw.githubusercontent.com/movablecode/pyro-imageviewer/510f134920f61b3a05624caa5d3befbc535e5534/dist/imageviewer-0.1.1.tar.gz",
+      "sha256": "f3c0dbba7291dcb887720b66288dd090edff680e61ba0d11aefd694ef77059d9",
+      "min_pyro": "0.9.22",
+      "vm": "main",
+      "permissions": [
+        "fs"
+      ],
+      "tags": [
+        "viewer",
+        "image",
+        "tui"
+      ],
+      "updated_at": "2026-12-30T13:47:17Z"
     }
   ],
-  "generated_at": "2026-12-30T10:43:24Z"
+  "generated_at": "2026-12-30T13:47:17Z"
 }
