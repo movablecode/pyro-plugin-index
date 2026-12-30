@@ -236,13 +236,13 @@
     },
     {
       "name": "adm-dummy-quest",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "description": "ADQ — minimal dummy quest game powered by pyro-adm (1 room, 2 actors, 4-dir sprites, A* pathfinding, hotspots, talk/look/use)",
       "author": "movablecode",
       "repo": "movablecode/adm-dummy-quest",
-      "tag": "v0.2.0",
-      "tarball_url": "https://raw.githubusercontent.com/movablecode/adm-dummy-quest/9e463714f16a900687925da1231426c395a52740/dist/adm-dummy-quest-0.2.0.tar.gz",
-      "sha256": "1022e60c7ca1353e4f7cbd639ae9419b6286a6ff45d0d1e42966ba636753c9fc",
+      "tag": "v0.2.1",
+      "tarball_url": "https://raw.githubusercontent.com/movablecode/adm-dummy-quest/44c1cdcf9a31c247666aef66c87b5790c1450b0d/dist/adm-dummy-quest-0.2.1.tar.gz",
+      "sha256": "ede109d1adf3a0dc1e4fb909eb76af3d07f8019654bfaab7a50461c816e630c4",
       "min_pyro": "0.9.16",
       "vm": "main",
       "permissions": [
@@ -256,8 +256,8 @@
       "dependencies": {
         "adm": ">=0.1.0"
       },
-      "updated_at": "2026-12-30T09:48:00Z"
+      "updated_at": "2026-12-30T10:43:24Z"
     }
   ],
-  "generated_at": "2026-12-30T09:48:00Z"
+  "generated_at": "2026-12-30T10:43:24Z"
 }
