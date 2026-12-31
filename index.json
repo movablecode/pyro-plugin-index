@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T14:06:14Z",
+  "updated_at": "2026-12-31T00:08:27Z",
   "packages": [
     {
       "name": "tetris",
@@ -278,6 +278,27 @@
         "tui"
       ],
       "updated_at": "2026-12-30T23:01:26Z"
+    },
+    {
+      "name": "admex",
+      "version": "0.8.0",
+      "description": "ADMEX - ADM Explorer: actor motion viewer (play, step, fps 24/12/8, walk movement, tint)",
+      "author": "movablecode",
+      "repo": "movablecode/pyro-admex",
+      "tag": "v0.8.0",
+      "tarball_url": "https://raw.githubusercontent.com/movablecode/pyro-admex/637a292c56306905cb3c4106919bf2003b98d9b7/dist/admex-0.8.0.tar.gz",
+      "sha256": "331d0a7d2f377829a2b2f32d7ad09a3c68c8195a96f994f16c55b861ca783092",
+      "min_pyro": "0.9.23",
+      "vm": "main",
+      "permissions": [
+        "fs"
+      ],
+      "tags": [
+        "tool",
+        "adventure",
+        "animation"
+      ],
+      "updated_at": "2026-12-31T00:08:27Z"
     }
   ],
   "generated_at": "2026-12-30T23:01:26Z"
